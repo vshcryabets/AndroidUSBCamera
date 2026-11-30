@@ -6,12 +6,18 @@
 namespace auvc {
 
 enum FrameFormat {
+        // Video formats
         YUYV,
         RGBA,
         RGB,
         RGBX,
         YUV420P,
         ENCODED,
+        // Audio formats
+        PCM_S16LE,
+        PCM_S24LE,
+        PCM_S32LE,
+        PCM_FLOAT32,
         NONE
     };
 

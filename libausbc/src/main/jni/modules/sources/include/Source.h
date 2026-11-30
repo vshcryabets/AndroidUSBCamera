@@ -35,8 +35,8 @@ namespace auvc {
 
     struct Resolution {
         uint8_t id;
-        uint16_t width;
-        uint16_t height;
+        int32_t width;
+        int32_t height;
         std::vector<float> fps;
     };
 
