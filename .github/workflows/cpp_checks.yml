@@ -41,6 +41,11 @@ jobs:
         sudo apt-get install -y libx264-dev libgtk-4-dev libportaudio2 portaudio19-dev libavcodec-dev \
             libavformat-dev libavutil-dev pkg-config libudev-dev libjpeg-dev
 
+    - name: Install Android SDK CMake 3.31.6
+      run: |
+        yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses || true
+        "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "cmake;3.31.6"
+
     - name: Prepare build
       run: python workflow_build.py --prepare
 
