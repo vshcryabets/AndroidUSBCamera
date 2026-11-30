@@ -6,19 +6,19 @@
 namespace auvc {
 
 enum FrameFormat {
-        // Video formats
-        YUYV,
-        RGBA,
-        RGB,
-        RGBX,
-        YUV420P,
-        ENCODED,
+        // Video formats (keep values stable for JNI/Kotlin ordinal mapping)
+        YUYV = 0,
+        RGBA = 1,
+        RGB = 2,
+        RGBX = 3,
+        YUV420P = 4,
+        ENCODED = 5,
+        NONE = 6,
         // Audio formats
-        PCM_S16LE,
-        PCM_S24LE,
-        PCM_S32LE,
-        PCM_FLOAT32,
-        NONE
+        PCM_S16LE = 7,
+        PCM_S24LE = 8,
+        PCM_S32LE = 9,
+        PCM_FLOAT32 = 10
     };
 
 class Frame {
